@@ -109,7 +109,7 @@ portfolio-website/
 ├── public/
 │   ├── IMG_0610.JPG          # Profile photo (original)
 │   ├── IMG_0610.webp         # Profile photo (optimized)
-│   ├── Luis_QuirozViveros_Resume.pdf
+│   ├── Luis_Quiroz_Viveros_Resume.pdf
 │   ├── favicon.svg
 │   ├── og-image.svg
 │   ├── robots.txt

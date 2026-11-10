@@ -60,7 +60,7 @@ const Hero = () => {
                 Contact Me
               </motion.a>
               <motion.a
-                href="/Luis_QuirozViveros_Resume.pdf"
+                href="/Luis_Quiroz_Viveros_Resume.pdf"
                 className="btn-secondary inline-flex items-center justify-center gap-2"
                 download
                 whileHover={{ scale: 1.04, y: -2 }}

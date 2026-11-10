@@ -27,7 +27,7 @@ const Resume = () => {
                   </div>
                 </div>
                 <motion.a
-                  href="/Luis_QuirozViveros_Resume.pdf"
+                  href="/Luis_Quiroz_Viveros_Resume.pdf"
                   download
                   className="btn-primary inline-flex items-center gap-2 whitespace-nowrap"
                   whileHover={{ scale: 1.04, y: -2 }}
